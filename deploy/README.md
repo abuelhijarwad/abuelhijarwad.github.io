@@ -26,15 +26,17 @@ Domain used below: `axiom-il.co` (the app stays on `gates.axiom-il.co`). Replace
    ```
 6. HTTPS: `sudo certbot --nginx -d axiom-il.co` (choose to redirect HTTP to HTTPS).
 
-## Update later
+## Automatic updates
 
-Copy `update.sh` to the server once, then run it whenever there is a new version:
+Every push to `main` makes GitHub rebuild the site and refresh the `build` branch. Let the server check for it every 5 minutes (run these from the folder that contains `update.sh`):
+
 ```bash
 sudo install -m 755 update.sh /usr/local/bin/axiom-update
-sudo axiom-update
+echo '*/5 * * * * root /usr/local/bin/axiom-update >/dev/null 2>&1' | sudo tee /etc/cron.d/axiom-update
+sudo axiom-update          # test once; prints nothing when already up to date
 ```
 
-`update.sh` fetches the newest build and replaces the files. Visitors get the new version on the next page load.
+A change shows up on the site about 2 to 7 minutes after the push. If a build fails, the server keeps the last working version.
 
 ## Without git
 

@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Run on the VPS to get the latest built site. Needs only git; no Node.
-# One-time install:  see deploy/README.md
+# Pulls the newest built site on the VPS. Needs only git; no Node.
+# Safe to run by hand or from cron: it does nothing when there is no new build.
 set -euo pipefail
 
 DIR=/var/www/axiom
 BRANCH=build
 
-git -C "$DIR" fetch --depth 1 origin "$BRANCH"
-git -C "$DIR" reset --hard "origin/$BRANCH"
-echo "Site updated to $(git -C "$DIR" log -1 --format='%h %s')"
+cd "$DIR"
+git fetch --depth 1 -q origin "$BRANCH"
+if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+  git reset --hard -q FETCH_HEAD
+  echo "Site updated to $(git log -1 --format='%h %s')"
+fi
