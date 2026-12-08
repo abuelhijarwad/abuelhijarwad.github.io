@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://axiom.co.il/sitemap.xml
+Sitemap: https://axiom-il.co/sitemap.xml

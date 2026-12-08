@@ -36,6 +36,7 @@ The form posts straight from the visitor's browser to a Discord channel, as one 
    VITE_DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/....
    ```
 3. On Vercel (or any host): add the same variable in the project's environment variables, then redeploy. Vite reads it at build time.
+4. On your own server there is a simpler way: put the URL in `/runtime-config.js` (a plain file next to the site, see `public/runtime-config.js`). It is read when the page loads, so changing it needs no rebuild. `deploy/` shows how.
 
 If the variable is empty the form falls back to opening the visitor's email app, and logs a warning in the console.
 
@@ -43,10 +44,10 @@ Be aware of one limit of this approach: the webhook URL ends up in the built Jav
 
 ## Before launch: edit these
 
-1. `src/config.js` holds the email, phone and WhatsApp. Empty values are hidden on the site. The email is a placeholder (`hello@axiom.co.il`): change it to the real one.
+1. `src/config.js` holds the email, phone and WhatsApp. Empty values are hidden on the site. The email is a placeholder (`hello@axiom-il.co`): change it to the real one.
 2. `src/team.js` holds the CEO and team members: names in three languages (please check the spelling), photo path, links. Put photos in `public/team/`. The CEO's bio text is in the language files under `team.ceo`.
 3. Hebrew and Arabic copy was written for this site and should be read by a native speaker before launch. All text lives in `src/i18n/he.js`, `ar.js` and `en.js`, with the same structure in each file.
-4. `public/sitemap.xml` and the JSON-LD block in `index.html` assume the domain `https://axiom.co.il`.
+4. `public/sitemap.xml` and the JSON-LD block in `index.html` assume the domain `https://axiom-il.co`.
 
 ## Project layout
 
@@ -72,6 +73,10 @@ Brand colors and fonts come from the Visual Identity folder (`brand-tokens.css`)
 
 Any static host works. The site is a single-page app, so unknown paths must serve `index.html`. `vercel.json` already does that for Vercel. On other hosts add the equivalent rewrite.
 
+### Your own server (nginx)
+
+The workflow also publishes a clean build to the `build` branch (no secrets inside). A VPS only needs nginx and git to serve it: see `deploy/README.md`, `deploy/nginx-axiom.conf` and `deploy/update.sh`.
+
 ### GitHub Pages (already set up)
 
 `.github/workflows/deploy.yml` builds the site and publishes it on every push to `main`.
@@ -81,7 +86,7 @@ Any static host works. The site is a single-page app, so unknown paths must serv
 3. Optional: Settings > Secrets and variables > Actions > New repository secret, name `VITE_DISCORD_WEBHOOK_URL`, value your webhook. Then run the workflow again (Actions > Deploy site > Run workflow).
 4. The site appears at `https://<user>.github.io/<repo>/` only if the repository is named `<user>.github.io`; for any other repository name use a custom domain (below), because the site expects to live at the root of its address.
 
-Custom domain such as `www.axiom.co.il`: add a file `public/CNAME` containing just the domain, set the same domain in Settings > Pages, and create a DNS `CNAME` record pointing to `<user>.github.io`.
+Custom domain such as `www.axiom-il.co`: add a file `public/CNAME` containing just the domain, set the same domain in Settings > Pages, and create a DNS `CNAME` record pointing to `<user>.github.io`.
 
 ## Fonts
 
