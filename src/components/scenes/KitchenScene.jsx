@@ -16,9 +16,9 @@ const stepper = {
 }
 
 /** The counter iPad, the small server, and the kitchen printer. One 9 s loop. */
-export default function KhabbazScene() {
+export default function KitchenScene() {
   const { t } = useI18n()
-  const s = t.scene.khabbaz
+  const s = t.scene.kitchen
   const products = t.scene.bakery.products
   const lines = qty.map((n, i) => [n, products[i]]).filter(([n]) => n > 0)
   return (

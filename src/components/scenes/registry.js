@@ -1,5 +1,7 @@
 import GatesScene from './GatesScene'
-import KhabbazScene from './KhabbazScene'
+import KitchenScene from './KitchenScene'
+import BookingScene from './BookingScene'
+import ShopScene from './ShopScene'
 import GenericScene from './GenericScene'
 
 /**
@@ -8,7 +10,9 @@ import GenericScene from './GenericScene'
  */
 export const sceneRegistry = {
   gates: GatesScene,
-  khabbaz: KhabbazScene,
+  kitchen: KitchenScene,
+  booking: BookingScene,
+  shop: ShopScene,
 }
 
 export const sceneFor = (key) => sceneRegistry[key] ?? GenericScene

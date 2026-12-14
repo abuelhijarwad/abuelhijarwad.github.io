@@ -4,7 +4,7 @@ export default {
   name: 'English',
   meta: {
     home: { title: 'Axiom | Hardware and software, as one system', desc: 'Axiom builds complete hardware and software systems for any kind of business, around the way it actually works.' },
-    work: { title: 'Our work | Axiom', desc: 'Systems we build, where software and hardware work as one: smart gate access and ordering with kitchen printing for a bakery.' },
+    work: { title: 'Our work | Axiom', desc: 'Systems and sites we build: smart gate access with plate recognition, ordering and kitchen printing for a bakery, and custom websites for salons, bookings and online stores.' },
     contact: { title: 'Contact | Axiom', desc: 'Tell us about your business and what is not working today. We will get back to you soon.' },
     team: { title: 'Team | Axiom', desc: 'Meet the people behind Axiom: the founder and the team that builds both the software and the hardware.' },
     notFound: { title: 'Page not found | Axiom', desc: 'This page does not exist.' },
@@ -40,8 +40,10 @@ export default {
     warehouse: { stock: 'Stock', scanned: 'Scanned', items: ['Olive oil', 'Flour', 'Cartons', 'Sugar'] },
     retail: { total: 'Total', paid: 'Paid', sale: 'New price' },
     queue: { take: 'Take a ticket', serving: 'Now serving', next: 'Next', counter: 'Counter' },
-    gates: { app: 'Axiom Gates', gate: 'Main gate', connected: 'Connected', open: 'Open the gate', opening: 'Opening', opened: 'Gate opened', now: 'From the app', bluetooth: 'Bluetooth' },
-    khabbaz: { order: 'Order', connected: 'Connected', send: 'Send', kitchen: 'Kitchen', network: 'Shop network' },
+    gates: { app: 'Axiom Gates', gate: 'Main gate', connected: 'Connected', open: 'Open the gate', opening: 'Opening', recognized: 'Plate recognized', entries: 'Entries', allowed: 'Allowed', bluetooth: 'Bluetooth' },
+    kitchen: { order: 'Order', connected: 'Connected', send: 'Send', kitchen: 'Kitchen', network: 'Shop network' },
+    salon: { name: 'Salon', title: 'Book an appointment', services: ['Haircut', 'Color', 'Manicure'], book: 'Book', booked: 'Booked', bookings: 'Bookings', tomorrow: 'Tomorrow', new: 'New' },
+    shop: { name: 'Shop', cart: 'Cart', total: 'Total', order: 'Order', sent: 'Sent', orders: 'Orders', new: 'New', products: ['Bag', 'Cap', 'Mug', 'Shirt', 'Bottle', 'Notebook'] },
   },
   bridge: {
     title: 'Two worlds, one system.',
@@ -72,7 +74,7 @@ export default {
   cta: { title: 'Let us build the system your business runs on.', button: 'Talk to us' },
   work: {
     title: 'Our work',
-    sub: 'Each project is software and hardware, built to work as one.',
+    sub: 'Systems that join software and hardware, and websites built around your business.',
     instagram: 'Instagram',
     soon: 'The Instagram link will be added soon',
   },

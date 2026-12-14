@@ -442,20 +442,8 @@ html[lang='ar'] .leading-display {
   }
 }
 
-/* Gates scene: one 9 s loop. The phone button is pressed at 78%, then the arm lifts. */
-@keyframes gate-arm {
-  0%,
-  78% {
-    transform: rotate(0deg);
-  }
-  87%,
-  94% {
-    transform: rotate(-52deg);
-  }
-  100% {
-    transform: rotate(0deg);
-  }
-}
+/* Work page scenes: one 9 s loop each. Booking and shop scenes press their button at 78% (see "press"),
+   then show the result with show-open / hide-open (label swap) and gate-note (new row). */
 @keyframes show-open {
   0%,
   78% {
@@ -495,6 +483,113 @@ html[lang='ar'] .leading-display {
     opacity: 1;
     transform: none;
   }
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+
+/* Gates scene: the camera scans the plate (12-50%), the plate is recognised (52%), the arm lifts (58-68%) and closes again. */
+@keyframes plate-frame {
+  0%,
+  8% {
+    opacity: 0;
+  }
+  12%,
+  50% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes plate-sweep {
+  0%,
+  12% {
+    transform: translateY(0);
+  }
+  24% {
+    transform: translateY(5em);
+  }
+  36% {
+    transform: translateY(0);
+  }
+  48%,
+  100% {
+    transform: translateY(5em);
+  }
+}
+@keyframes plate-chip {
+  0%,
+  46% {
+    opacity: 0;
+    transform: translateY(1em) scale(0.96);
+  }
+  53%,
+  92% {
+    opacity: 1;
+    transform: none;
+  }
+  98%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes plate-arm {
+  0%,
+  58% {
+    transform: rotate(0deg);
+  }
+  68%,
+  90% {
+    transform: rotate(-52deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes plate-on {
+  0%,
+  61% {
+    opacity: 0;
+  }
+  62.5%,
+  94% {
+    opacity: 1;
+  }
+  95.5%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes plate-off {
+  0%,
+  61% {
+    opacity: 1;
+  }
+  62.5%,
+  94% {
+    opacity: 0;
+  }
+  95.5%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes plate-log {
+  0%,
+  60% {
+    opacity: 0;
+    transform: translateY(1.2em) scale(0.97);
+  }
+  68%,
+  93% {
+    opacity: 1;
+    transform: none;
+  }
+  99%,
   100% {
     opacity: 0;
     transform: none;
