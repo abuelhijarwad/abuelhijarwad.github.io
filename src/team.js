@@ -37,4 +37,15 @@ export const members = [
     },
     photo: '',
   },
+  {
+    name: { en: 'Nael Abu Romi', he: 'נאיל אבו רומי', ar: 'نائل أبو رومي' },
+    role: { en: 'Head of Systems Architecture', he: 'ראש תחום ארכיטקטורת מערכות', ar: 'مسؤول قسم هندسة الأنظمة' },
+    study: { en: 'Computer scientist.', he: 'מדען מחשב.', ar: 'عالم حاسوب.' },
+    bio: {
+      en: 'Designs how the parts of a system fit together, so it stays fast and dependable as your business grows.',
+      he: 'מתכנן איך החלקים של המערכת משתלבים, כדי שתישאר מהירה ואמינה גם כשהעסק גדל.',
+      ar: 'يصمّم كيف تتكامل أجزاء النظام، ليبقى سريعًا وموثوقًا مع نمو عملكم.',
+    },
+    photo: '',
+  },
 ]
