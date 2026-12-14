@@ -16,17 +16,6 @@ export const ceo = {
 
 export const members = [
   {
-    name: { en: 'Mohammad Hijazi', he: 'מוחמד חיג׳אזי', ar: 'محمد حجازي' },
-    role: { en: 'Head of Development and Production', he: 'ראש תחום פיתוח וייצור', ar: 'مسؤول قسم التطوير والإنتاج' },
-    study: { en: 'Computer scientist, specializing in artificial intelligence.', he: 'מדען מחשב, מתמחה בבינה מלאכותית.', ar: 'عالم حاسوب، متخصص في الذكاء الاصطناعي.' },
-    bio: {
-      en: 'Leads development and production, from the first prototype to a system that is ready to install.',
-      he: 'מוביל את הפיתוח והייצור, מהאב־טיפוס הראשון ועד מערכת מוכנה להתקנה.',
-      ar: 'يقود التطوير والإنتاج، من النموذج الأول حتى نظام جاهز للتركيب.',
-    },
-    photo: '',
-  },
-  {
     name: { en: 'Alaa Abuelhija', he: 'עלאא אבו אלהיג׳ה', ar: 'علاء أبو الهيجاء' },
     role: { en: 'CEO and Head of AI and Automation', he: 'מנכ״ל וראש תחום בינה מלאכותית ואוטומציה', ar: 'المدير التنفيذي ومسؤول قسم الذكاء الاصطناعي والأتمتة' },
     study: { en: 'Information systems and computer vision.', he: 'מערכות מידע וראייה ממוחשבת.', ar: 'نظم المعلومات والرؤية الحاسوبية.' },
@@ -39,12 +28,12 @@ export const members = [
   },
   {
     name: { en: 'Nael Abu Romi', he: 'נאיל אבו רומי', ar: 'نائل أبو رومي' },
-    role: { en: 'Head of Systems Architecture', he: 'ראש תחום ארכיטקטורת מערכות', ar: 'مسؤول قسم هندسة الأنظمة' },
+    role: { en: 'Head of Systems Architecture and Development', he: 'ראש תחום ארכיטקטורת מערכות ופיתוח', ar: 'مسؤول قسم هندسة الأنظمة والتطوير' },
     study: { en: 'Computer scientist.', he: 'מדען מחשב.', ar: 'عالم حاسوب.' },
     bio: {
-      en: 'Designs how the parts of a system fit together, so it stays fast and dependable as your business grows.',
-      he: 'מתכנן איך החלקים של המערכת משתלבים, כדי שתישאר מהירה ואמינה גם כשהעסק גדל.',
-      ar: 'يصمّم كيف تتكامل أجزاء النظام، ليبقى سريعًا وموثوقًا مع نمو عملكم.',
+      en: 'Designs how the parts of a system fit together and leads its development, from the first prototype to a system ready to install.',
+      he: 'מתכנן איך החלקים של המערכת משתלבים ומוביל את הפיתוח שלה, מהאב־טיפוס הראשון ועד מערכת מוכנה להתקנה.',
+      ar: 'يصمّم كيف تتكامل أجزاء النظام ويقود تطويره، من النموذج الأول حتى نظام جاهز للتركيب.',
     },
     photo: '',
   },

@@ -100,7 +100,7 @@ export default {
   },
   team: {
     title: 'The people behind Axiom.',
-    sub: 'Four people, each strong on a different side of the system: devices, software, architecture, and machines that see and decide.',
+    sub: 'Three people, each strong on a different side of the system: devices, software, architecture, and machines that see and decide.',
     ceo: {
       role: 'Founder and CTO',
       bio: [
