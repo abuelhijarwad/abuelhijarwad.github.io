@@ -6,7 +6,7 @@
  *   and set the path here. While it is empty, a placeholder with the Axiom mark is shown.
  * - links: anything left empty is hidden.
  *
- * The CEO's bio text lives in the language files (src/i18n/*.js, under team.ceo).
+ * The founder's bio text lives in the language files (src/i18n/*.js, under team.ceo).
  */
 export const ceo = {
   name: { en: 'Rwad Abuelhija', he: 'רואד אבו אלהיג׳ה', ar: 'رواد أبو الهيجاء' },
@@ -28,12 +28,12 @@ export const members = [
   },
   {
     name: { en: 'Alaa Abuelhija', he: 'עלאא אבו אלהיג׳ה', ar: 'علاء أبو الهيجاء' },
-    role: { en: 'Head of AI and Automation', he: 'ראש תחום בינה מלאכותית ואוטומציה', ar: 'مسؤول قسم الذكاء الاصطناعي والأتمتة' },
+    role: { en: 'CEO and Head of AI and Automation', he: 'מנכ״ל וראש תחום בינה מלאכותית ואוטומציה', ar: 'المدير التنفيذي ومسؤول قسم الذكاء الاصطناعي والأتمتة' },
     study: { en: 'Information systems and computer vision.', he: 'מערכות מידע וראייה ממוחשבת.', ar: 'نظم المعلومات والرؤية الحاسوبية.' },
     bio: {
-      en: 'Leads AI and automation, so repetitive work in your business runs by itself.',
-      he: 'מוביל את תחום הבינה המלאכותית והאוטומציה, כדי שעבודה חוזרת בעסק שלכם תרוץ מעצמה.',
-      ar: 'يقود الذكاء الاصطناعي والأتمتة، لتعمل المهام المتكررة في عملكم من تلقاء نفسها.',
+      en: 'Leads the company and its AI and automation, so repetitive work in your business runs by itself.',
+      he: 'מוביל את החברה ואת תחום הבינה המלאכותית והאוטומציה, כדי שעבודה חוזרת בעסק שלכם תרוץ מעצמה.',
+      ar: 'يقود الشركة ومعها الذكاء الاصطناعي والأتمتة، لتعمل المهام المتكررة في عملكم من تلقاء نفسها.',
     },
     photo: '',
   },

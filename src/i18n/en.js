@@ -102,10 +102,10 @@ export default {
     title: 'The people behind Axiom.',
     sub: 'Four people, each strong on a different side of the system: devices, software, architecture, and machines that see and decide.',
     ceo: {
-      role: 'Founder and CEO',
+      role: 'Founder and CTO',
       bio: [
         'Rwad is an electrical and electronics engineer specializing in communication and embedded systems. He designs and builds both the devices and the software that runs them.',
-        'He leads the company and how the hardware and the software fit together.',
+        'He leads technology: how the hardware and the software fit together.',
       ],
       focusTitle: 'Where he works',
       focus: ['Embedded hardware', 'Web and servers', 'Wireless systems', 'System design'],
