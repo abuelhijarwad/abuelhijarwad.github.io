@@ -4,13 +4,13 @@ import { Router, useRouter } from './router'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
-import About from './pages/About'
+import Work from './pages/Work'
 import Contact from './pages/Contact'
 import Team from './pages/Team'
 import NotFound from './pages/NotFound'
 import { useGlobalSpotlight } from './hooks/useSpotlight'
 
-const routes = { '/': Home, '/about': About, '/team': Team, '/contact': Contact }
+const routes = { '/': Home, '/work': Work, '/team': Team, '/contact': Contact }
 
 function Shell() {
   const { path } = useRouter()

@@ -25,6 +25,7 @@ export const themes = {
   bakery: { sa: '#d9861c', sd: '#a2600c', ss: '#ffefd2', dv: '#33210f', dv2: '#573a1c', dv0: '#1d1208', sp: '#fffbf3', sm: '#ecdcc3' },
   warehouse: { sa: '#0fa37f', sd: '#0a735a', ss: '#d8f5ec', dv: '#0c2b27', dv2: '#154540', dv0: '#061a17', sp: '#f5fbf9', sm: '#d3e6e1' },
   retail: { sa: '#7c5cff', sd: '#5a3bdb', ss: '#ece7ff', dv: '#1d1745', dv2: '#2f2670', dv0: '#0f0b2a', sp: '#faf8ff', sm: '#dfd9f3' },
+  gates: { sa: '#2a7bff', sd: '#1b57d6', ss: '#dfeaff', dv: '#0e2342', dv2: '#193a68', dv0: '#08142a', sp: '#f6f9ff', sm: '#d6e1f3' },
   queue: { sa: '#e63e7c', sd: '#b81f5a', ss: '#ffe3ee', dv: '#2a1021', dv2: '#46203a', dv0: '#170812', sp: '#fff8fb', sm: '#f0d6e1' },
 }
 export const themeStyle = (t) => ({ '--sa': t.sa, '--sd': t.sd, '--ss': t.ss, '--dv': t.dv, '--dv2': t.dv2, '--dv0': t.dv0, '--sp': t.sp, '--sm': t.sm })

@@ -4,12 +4,12 @@ export default {
   name: 'English',
   meta: {
     home: { title: 'Axiom | Hardware and software, as one system', desc: 'Axiom builds complete hardware and software systems for any kind of business, around the way it actually works.' },
-    about: { title: 'About | Axiom', desc: 'Axiom is a small, focused company that joins software and hardware into one solution for businesses.' },
+    work: { title: 'Our work | Axiom', desc: 'Systems we build, where software and hardware work as one: smart gate access and ordering with kitchen printing for a bakery.' },
     contact: { title: 'Contact | Axiom', desc: 'Tell us about your business and what is not working today. We will get back to you soon.' },
     team: { title: 'Team | Axiom', desc: 'Meet the people behind Axiom: the founder and the team that builds both the software and the hardware.' },
     notFound: { title: 'Page not found | Axiom', desc: 'This page does not exist.' },
   },
-  nav: { solutions: 'Solutions', process: 'How we work', about: 'About', team: 'Team', contact: 'Contact', cta: 'Talk to us', menu: 'Menu', close: 'Close', skip: 'Skip to content', home: 'Axiom, home' },
+  nav: { solutions: 'Solutions', process: 'How we work', work: 'Our work', team: 'Team', contact: 'Contact', cta: 'Talk to us', menu: 'Menu', close: 'Close', skip: 'Skip to content', home: 'Axiom, home' },
   ui: { toLight: 'Switch to light mode', toDark: 'Switch to dark mode', language: 'Language', pause: 'Pause', play: 'Play', prev: 'Previous', next: 'Next' },
   hero: {
     title: ['Where software', 'meets hardware.'],
@@ -40,6 +40,8 @@ export default {
     warehouse: { stock: 'Stock', scanned: 'Scanned', items: ['Olive oil', 'Flour', 'Cartons', 'Sugar'] },
     retail: { total: 'Total', paid: 'Paid', sale: 'New price' },
     queue: { take: 'Take a ticket', serving: 'Now serving', next: 'Next', counter: 'Counter' },
+    gates: { app: 'Axiom Gates', gate: 'Main gate', connected: 'Connected', open: 'Open the gate', opening: 'Opening', opened: 'Gate opened', now: 'From the app', bluetooth: 'Bluetooth' },
+    khabbaz: { order: 'Order', connected: 'Connected', send: 'Send', kitchen: 'Kitchen', network: 'Shop network' },
   },
   bridge: {
     title: 'Two worlds, one system.',
@@ -68,21 +70,11 @@ export default {
     ],
   },
   cta: { title: 'Let us build the system your business runs on.', button: 'Talk to us' },
-  about: {
-    title: 'Software and hardware, built by one team.',
-    sub: 'We plan, build and install complete systems for businesses.',
-    p1: 'Axiom is a small, focused company that joins software and hardware into one solution. We work with businesses, not consumers, and with all kinds of them: food and retail, warehouses, services, workshops and more.',
-    p2: 'Every solution is built around the business itself. We do not squeeze it into a template. We fit the system to the way it works.',
-    markTitle: 'Our mark',
-    markText: 'Two lines that cross: software and hardware, meeting at one point.',
-    principlesTitle: 'What matters to us',
-    principles: [
-      { title: 'Clear', text: 'A system you understand at a glance, even in the middle of a rush.' },
-      { title: 'Reliable', text: 'Equipment that does not fail on a Friday afternoon.' },
-      { title: 'Connected', text: 'Software and hardware built together, so they work together.' },
-    ],
-    whoTitle: 'Who we work with',
-    who: ['Food and hospitality', 'Retail and shops', 'Warehouses and logistics', 'Clinics and services', 'Workshops and industry', 'Anything else'],
+  work: {
+    title: 'Our work',
+    sub: 'Each project is software and hardware, built to work as one.',
+    instagram: 'Instagram',
+    soon: 'The Instagram link will be added soon',
   },
   contact: {
     title: 'Let us talk.',

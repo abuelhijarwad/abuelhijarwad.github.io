@@ -18,7 +18,7 @@ export default function Navbar() {
   const links = [
     { to: '/#solutions', label: t.nav.solutions },
     { to: '/#process', label: t.nav.process },
-    { to: '/about', label: t.nav.about },
+    { to: '/work', label: t.nav.work },
     { to: '/team', label: t.nav.team },
     { to: '/contact', label: t.nav.contact },
   ]

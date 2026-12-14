@@ -18,13 +18,21 @@ npm run preview        # serve the production build locally
 
 ## What is in it
 
-- Pages: Home, About, Team, Contact, and a 404 (`/`, `/about`, `/team`, `/contact`).
+- Pages: Home, Our work, Team, Contact, and a 404 (`/`, `/work`, `/team`, `/contact`).
 - Languages: Hebrew (default), Arabic, English. Switch from the header. The choice is remembered, and `lang` and `dir` on `<html>` change with it (Hebrew and Arabic are right-to-left).
 - Theme: light and dark. Follows the system setting until the visitor presses the toggle, then their choice is remembered.
 - Home: an auto-rotating showcase (restaurants, bakeries, warehouses, retail, service) with a progress bar, pause button, swipe and arrow keys; a band of 20 business types; the moment where the two strokes of the Axiom mark cross (it plays once, by itself, when it comes into view, and never holds the scroll); four solution cards; a four-step process whose line draws itself.
 - Light that follows the pointer: any element with the `.spot` class gets a glow and a lit edge under the mouse (one listener for the whole page, see `src/hooks/useSpotlight.js`). Add `spot` to a new card and it works.
 - Other touches: a soft light and dot grid in the hero, headings that rise word by word, a reading-progress line under the header, page transitions, a large faint wordmark in the footer.
 - Responsive from 320px phones to wide desktops. Motion respects "reduce motion".
+
+## Adding a project to the Work page
+
+Open `src/projects.js`, copy one block to the end of the list and change it. Names and texts are written in the three languages (`en`, `he`, `ar`). Nothing else needs to change.
+
+- `instagram`: put the full link (for example `'https://www.instagram.com/yourname/'`). While it is empty, the Instagram button is shown dimmed and does nothing.
+- `theme`: the colours of the card (`gates`, `bakery`, `restaurant`, `warehouse`, `retail`, `queue`).
+- `scene`: the drawing. Without it, a generic screen-and-phone picture in the project's colours is used, so a project can go live with text only. To give it its own drawing later, add a component next to `GatesScene.jsx` in `src/components/scenes/` and list it in `registry.js`. Animations such as `gate-arm` live in `src/index.css`.
 
 ## Contact form: Discord webhook
 
@@ -55,14 +63,15 @@ Be aware of one limit of this approach: the webhook URL ends up in the built Jav
 src/
   config.js            contact details, webhook (from .env)
   team.js              CEO and team members
+  projects.js          projects on the Work page (add a project here)
   i18n/                he / ar / en dictionaries and the language provider
   theme.jsx            light, dark and system theme
   router.jsx           small history-API router (pages, in-page anchors)
   index.css            brand tokens, Tailwind theme, animations, pointer light
   lib/sendToDiscord.js posts the contact form to the webhook
   components/          Navbar, Hero, Showcase, Industries, Bridge, What, Process, ContactForm, ...
-    scenes/            the five illustrated scenes used by the showcase
-  pages/               Home, About, Team, Contact, NotFound
+    scenes/            the illustrated scenes: five for the home showcase, plus the Work page drawings (registry.js)
+  pages/               Home, Work, Team, Contact, NotFound
   hooks/               in-view, pointer light, page title
 public/                favicons, web manifest, robots.txt, sitemap.xml
 ```

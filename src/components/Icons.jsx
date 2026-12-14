@@ -25,6 +25,13 @@ const paths = {
       <circle cx="12" cy="9.5" r="2.5" />
     </>
   ),
+  instagram: (
+    <>
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17" cy="7" r="0.6" fill="currentColor" />
+    </>
+  ),
   check: <path d="m5 12.5 4.5 4.5L19 7.5" />,
   pause: <path d="M8 5v14M16 5v14" />,
   play: <path d="M8 5.5v13l11-6.5Z" />,

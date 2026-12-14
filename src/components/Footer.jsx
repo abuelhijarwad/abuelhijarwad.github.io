@@ -18,7 +18,7 @@ export default function Footer() {
           <p className="font-medium">{t.footer.pages}</p>
           <Link to="/#solutions" className="text-muted transition hover:text-fg">{t.nav.solutions}</Link>
           <Link to="/#process" className="text-muted transition hover:text-fg">{t.nav.process}</Link>
-          <Link to="/about" className="text-muted transition hover:text-fg">{t.nav.about}</Link>
+          <Link to="/work" className="text-muted transition hover:text-fg">{t.nav.work}</Link>
           <Link to="/team" className="text-muted transition hover:text-fg">{t.nav.team}</Link>
           <Link to="/contact" className="text-muted transition hover:text-fg">{t.nav.contact}</Link>
         </nav>

@@ -424,6 +424,83 @@ html[lang='ar'] .leading-display {
   }
 }
 
+/* Receipt for the Work page: slides out after the button press and stays fully visible until it fades at the end. */
+@keyframes ticket-print {
+  0%,
+  10% {
+    transform: translateY(100%);
+    opacity: 1;
+  }
+  52%,
+  90% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 0;
+  }
+}
+
+/* Gates scene: one 9 s loop. The phone button is pressed at 78%, then the arm lifts. */
+@keyframes gate-arm {
+  0%,
+  78% {
+    transform: rotate(0deg);
+  }
+  87%,
+  94% {
+    transform: rotate(-52deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes show-open {
+  0%,
+  78% {
+    opacity: 0;
+  }
+  80%,
+  95% {
+    opacity: 1;
+  }
+  97%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes hide-open {
+  0%,
+  78% {
+    opacity: 1;
+  }
+  80%,
+  95% {
+    opacity: 0;
+  }
+  97%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes gate-note {
+  0%,
+  80% {
+    opacity: 0;
+    transform: translateY(1.2em) scale(0.96);
+  }
+  87%,
+  94% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+
 /* Blueprint dot grid used behind scenes. */
 .dots {
   background-image: radial-gradient(color-mix(in oklab, var(--c-fg) 11%, transparent) 1px, transparent 1.5px);
